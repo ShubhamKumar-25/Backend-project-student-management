@@ -1,0 +1,11 @@
+# Node modules
+backend/node_modules/
+
+# Environment file
+backend/.env
+
+# Logs
+backend/*.log
+
+# Sensitive config file (if still used)
+backend/config/db.js
